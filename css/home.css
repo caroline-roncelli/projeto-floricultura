@@ -1,0 +1,33 @@
+.conteudo__secundario {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0.625rem 17rem;
+ }
+
+ .conteudo__secundario__centralizar {
+    display: flex;
+    flex-direction: column;
+ }
+
+ .conteudo__secundario__titulo {
+    font-family:'OpenSans Bold', sans-serif;
+    font-weight: bolder;
+    font-size: 1.563rem;
+    color: rgb(12, 73, 12);
+ }
+
+ .conteudo__secundario__texto {
+    font-family: 'OpenSans Regular', sans-serif;
+    font-size: 1.25rem;
+    color: rgb(12, 73, 12);
+ }
+
+ .conteudo__secundario img {
+    display: flex;
+    width: 400px;   
+ }
+
+ 
+
+

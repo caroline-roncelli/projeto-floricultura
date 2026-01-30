@@ -1,0 +1,8 @@
+ .conteudo__secundario__sobre {
+    display: flex;
+    text-align: center;
+    font-family: 'OpenSans Regular', sans-serif;
+    font-size: 1.25rem;
+    padding: 4rem;
+    color: rgb(12, 73, 12);
+}

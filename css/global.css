@@ -1,0 +1,87 @@
+@font-face {
+    font-family:'OpenSans Regular' ;
+    src: url("../fonts/OpenSans_SemiCondensed-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-display: swap;
+ }
+
+  @font-face {
+    font-family:'OpenSans Bold' ;
+    src: url("../fonts/OpenSans_Condensed-SemiBold.ttf") format('truetype');
+    font-style: normal;
+    font-display: swap;
+ }
+ 
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ body {
+    display: flex;
+    flex-direction: column;
+ }
+
+ .cabecalho {
+    display: flex;
+    justify-content: center;
+    padding: 1.88rem ;
+    background-color: rgb(12, 73, 12);
+    gap: 1.88rem; 
+ }
+
+ .cabecalho__links {
+    font-family: 'OpenSans Bold', sans-serif;
+    font-size: 1.25rem;
+    color: white;
+    text-decoration: none;
+ }
+
+ .conteudo {
+    display: flex;
+    flex-direction: column;
+ }
+
+ .conteudo__principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6rem;
+    background-color:rgb(230, 217, 182);
+ }
+
+ .conteudo__principal__titulo {
+    font-family:'OpenSans Bold', sans-serif;
+    font-weight: bolder;
+    font-size: 3.125rem;
+    color: rgb(12, 73, 12);
+ }
+
+ .conteudo__principal__texto {
+    font-family: 'OpenSans Regular', sans-serif;
+    font-size: 1.25rem;
+    color: rgb(12, 73, 12);
+ }
+
+ .rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.88rem ;
+    background-color: rgb(12, 73, 12);
+    gap: 0.625rem; 
+ }
+
+ .rodape__titulo {
+    font-family:'OpenSans Bold', sans-serif;
+    font-weight: bolder;
+    font-size: 1.25rem;
+    color: white;
+ }
+
+ .rodape__texto {
+    font-family:'OpenSans Regular', sans-serif;
+    font-size: 1rem;
+    color: white;
+ }

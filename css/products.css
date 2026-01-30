@@ -1,0 +1,47 @@
+@font-face {
+    font-family:'OpenSans Regular' ;
+    src: url("../fonts/OpenSans_SemiCondensed-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-display: swap;
+ }
+
+.conteudo__imagens {
+    display: flex;
+    flex-direction: column;
+    gap: 3.125rem;
+    padding: 3rem;
+}
+
+.conteudo__imagens__superior{
+    display: flex;
+    justify-content: center;
+}
+
+.conteudo__imagens__superior img{
+    width: 18.75rem;
+}
+
+.conteudo__imagens__superior__descricao {
+    display: flex;
+    justify-content: center;
+    font-family: 'OpenSans Regular', sans-serif;
+    font-size: 1.25rem;
+    color: rgb(12, 73, 12);;
+}
+
+.conteudo__imagens__inferior {
+    display: flex;
+    justify-content: center;
+}
+
+.conteudo__imagens__inferior img {
+    width: 18rem;
+}
+
+.conteudo__imagens__inferior__descricao {
+    display: flex;
+    justify-content: center;
+    font-family: 'OpenSans Regular', sans-serif;
+    font-size: 1.25rem;
+    color: rgb(12, 73, 12);;
+}
