@@ -28,6 +28,13 @@
     width: 400px;   
  }
 
+ @media (max-width: 1090px) {
+   .conteudo__secundario {
+      flex-direction: column-reverse;
+   }
+ }
+
+
  
 
 
